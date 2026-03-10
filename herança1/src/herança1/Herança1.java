@@ -1,21 +1,24 @@
-/*
- * To change this license header, choose License Headers in Project Properties.
- * To change this template file, choose Tools | Templates
- * and open the template in the editor.
- */
+/
 package herança1;
 
-/**
- *
- * @author aluno.saolucas
- */
 public class Herança1 {
 
-    /**
-     * @param args the command line arguments
-     */
     public static void main(String[] args) {
-        // TODO code application logic here
+           Aluno aluno1 = new Aluno();
+
+      
+        aluno1.setNome("João Silva");
+        aluno1.setIdade(20);
+        aluno1.setMatricula("20260001");
+        aluno1.setCurso("Engenharia de Software");
+
+        
+        System.out.println("Dados do Aluno:");
+        System.out.println("Nome: " + aluno1.getNome());
+        System.out.println("Idade: " + aluno1.getIdade());
+        System.out.println("Matrícula: " + aluno1.getMatricula());
+        System.out.println("Curso: " + aluno1.getCurso());
+  
     }
     
 }
